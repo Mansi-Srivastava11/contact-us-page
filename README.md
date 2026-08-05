@@ -32,6 +32,14 @@ A modern and fully responsive **Contact Us** page built with **React.js**, **Vit
 
 ---
 
+## 📋 Prerequisites
+
+- Node.js
+- npm
+- Git
+
+---
+
 ## 📁 Project Structure
 
 ```text
@@ -146,9 +154,9 @@ This project helped practice:
 
 ---
 
-## Project Preview
+## 📸 Project Preview
 
--public\images\screenshot.png
+![Contact Us Page](public/images/screenshot.png)
 
 ---
 
@@ -156,7 +164,7 @@ This project helped practice:
 
 **Mansi Srivastava**
 
-Aspiring MERN Stack Developer passionate about building responsive, user-friendly, and modern web applications using React.js, Node.js, Express.js, and MongoDB.
+Aspiring MERN Stack Developer passionate about building responsive, user-friendly, and scalable web applications using React.js, Node.js, Express.js, and MongoDB. Continuously learning modern web technologies and creating real-world projects to strengthen full-stack development skills.
 
 ---
 
@@ -171,3 +179,4 @@ It motivates me to build more amazing projects!
 ## 📄 License
 
 This project is open source and available under the **MIT License**.
+
