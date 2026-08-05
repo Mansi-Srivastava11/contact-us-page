@@ -1,0 +1,251 @@
+.container{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:50px;
+
+margin-top:20px;
+
+}
+
+.top_btn{
+    display: flex;
+    gap: 20px;
+    width:100%;
+    margin-bottom:20px;
+}
+
+.contact_form{
+
+flex:1;
+order:1;
+max-width:620px;
+width:100%;
+margin-top:20px;
+
+}
+
+.contact_image{
+
+flex:1;
+
+  order:2;
+
+display:flex;
+
+justify-content:center;
+ align-self:flex-start;
+    margin-top:70px;
+
+}
+
+.contact_image img{
+
+width:100%;
+
+max-width:520px;
+
+height:auto;
+transition:.3s;
+}
+
+
+
+.contact_image img:hover{
+
+transform:scale(1.03);
+
+}
+
+
+.emailBtn{
+    width:100%;
+    margin:18px 0 28px;
+}
+form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:22px;
+
+}
+
+.form_control{
+
+position:relative;
+
+}
+
+.form_control label{
+
+position:absolute;
+
+top:-10px;
+
+left:15px;
+
+background:white;
+
+padding:0 8px;
+
+color:#6C3BFF;
+
+font-size:15px;
+font-weight:600;
+}
+
+.form_control input{
+
+width:100%;
+
+height:55px;
+
+padding:0 15px;
+
+border:2px solid #D7CCFF;
+
+border-radius:8px;
+
+font-size:15px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.form_control textarea{
+
+width:100%;
+height: 170px;
+padding:15px;
+
+border:2px solid #D7CCFF;
+
+border-radius:8px;
+
+font-size:15px;
+
+resize:none;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.form_control input:focus,
+.form_control textarea:focus{
+
+border-color:#6C3BFF;
+
+}
+
+.form_control input:hover,
+.form_control textarea:hover{
+
+border-color:#A78BFA;
+box-shadow:0 0 8px rgba(108,59,255,.15);
+
+}
+
+.submit{
+
+display:flex;
+
+justify-content:flex-end;
+
+margin-top:20px;
+
+}
+
+/* ---------- Laptop ---------- */
+
+@media(max-width:1024px){
+
+.container{
+
+gap:60px;
+
+}
+
+.contact_image img{
+
+max-width:400px;
+
+}
+
+}
+
+/* ---------- Tablet ---------- */
+
+@media(max-width:768px){
+
+.container{
+
+flex-direction:column;
+
+}
+
+.contact_form{
+
+width:100%;
+
+}
+
+.top_btn{
+
+flex-direction:column;
+
+}
+
+.submit{
+
+justify-content:center;
+
+}
+
+.contact_image{
+
+margin-top:20px;
+
+}
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:576px){
+
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+}
+
+.contact_form{
+    order:2;
+    width:100%;
+}
+
+.contact_image{
+    order:1;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-top:0;
+}
+
+.contact_image img{
+    max-width:280px;
+    width:100%;
+    height:auto;
+}
+
+}

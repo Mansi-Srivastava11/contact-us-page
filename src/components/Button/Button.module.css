@@ -1,0 +1,51 @@
+.button{
+    flex: 1;
+    height: 50px;
+    min-width: 0;
+
+    background: #6C3BFF;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.button:hover{
+
+background:#8B5CF6;
+
+transform:translateY(-3px);
+
+box-shadow:0 8px 25px rgba(108,59,255,.25);
+
+}
+
+.outline_button {
+  background: white;
+  color: #6c3bff;
+  border: 2px solid #6c3bff;
+  width: 100%;
+  flex: none;
+}
+
+.outline_button:hover {
+  background: #f4efff;
+}
+
+@media (max-width: 768px) {
+  .button {
+    
+    width: 100%;
+    min-width: 100%;
+  }
+}
